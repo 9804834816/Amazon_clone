@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Amazon Clone</title>
+
+<link rel="stylesheet" href="style.css">
+
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
+
+</head>
+
+<body>
+
+<!-- ================= HEADER ================= -->
+<header>
+
+    <!-- NAVBAR -->
+    <div class="navbar">
+
+        <div class="nav-logo border">
+            <div class="logo"></div>
+        </div>
+
+        <div class="nav-address border2">
+            <p class="add-first">Deliver to</p>
+            <div class="add-icon">
+                <i class="fa-solid fa-location-dot"></i>
+                <p class="add-second">India</p>
+            </div>
+        </div>
+
+        <div class="nav-search">
+            <select class="search-select">
+                <option>All</option>
+            </select>
+            <input class="search-input" placeholder="Search Amazon">
+            <div class="search-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+        </div>
+
+        <div class="nav-signin border2">
+            <p><span>Hello, sign in</span></p>
+            <p class="nav-second">Account & Lists</p>
+        </div>
+
+        <div class="nav-return border2">
+            <p><span>Returns</span></p>
+            <p class="nav-second">& Orders</p>
+        </div>
+
+        <div class="nav-cart border2">
+            <i class="fa-solid fa-cart-shopping"></i> Cart
+        </div>
+    </div>
+
+    
+    <div class="panel">
+        <div class="panel-all">
+            <i class="fa-solid fa-bars"></i> All
+        </div>
+
+        <div class="panel-options">
+            <p>Today's Deals</p>
+            <p>Customer Service</p>
+            <p>Registry</p>
+            <p>Gift Cards</p>
+            <p>Sell</p>
+        </div>
+
+        <div class="panel-deals">
+            Shop deals in Electronics
+        </div>
+    </div>
+
+</header>
+
+
+<div class="slider-container">
+
+<button class="arrow left" onclick="moveLeft()">
+<i class="fa-solid fa-chevron-left"></i>
+</button>
+
+<div class="slider" id="slider">
+<img src="images/utencil.png">
+<img src="images/cloth.png">
+<img src="images/game.png"alt="Games">
+<img src="images/toy.png"alt="Toys">
+</div>
+
+<button class="arrow right" onclick="moveRight()">
+<i class="fa-solid fa-chevron-right"></i>
+</button>
+
+</div>
+
+
+<section class="products-section utencils-section">
+<h1>Kitchen Essentials</h1>
+
+<div class="products">
+
+<div class="product-card">
+<img src="images/chicken_shredder.png">
+<h4>Chicken Shredder</h4>
+<p class="price">Rs.799</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/cooker.png">
+<h4>Cooker</h4>
+<p class="price">Rs.2000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/rice_cooker.png">
+<h4>Rice Cooker</h4>
+<p class="price">Rs.3000</p>
+<button>Add to Cart</button>
+</div>
+
+
+<div class="product-card">
+<img src="images/Microwave_oven.png">
+<h4>Microwave oven</h4>
+<p class="price">Rs.20000</p>
+<button>Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="images/kettle.png">
+<h4>Kettle</h4>
+<p class="price">Rs.2000</p>
+<button>Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="images/sandwich_maker.png">
+<h4>Sandwich Maker</h4>
+<p class="price">Rs.2000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/toster.png">
+<h4>Toaster</h4>
+<p class="price">Rs.2000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/utencils.png">
+<h4>Utencils Set</h4>
+<p class="price">Rs.2000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/mixer.png">
+<h4>Mixer</h4>
+<p class="price">Rs.2500</p>
+<button>Add to Cart</button>
+</div>
+</div>
+</section>
+
+
+
+<section class="products-section clothing">
+<h1>Trends</h1>
+<div class="products">
+<div class="product-card">
+<img src="images/Gown.png">
+<h4>Gown</h4>
+<p>₹3000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/heel.png">
+<h4>Modern Heel</h4>
+<p>₹1000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/saree.png">
+<h4>Saree</h4>
+<p>₹2000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/Lehenga.png">
+<h4>Lehenga</h4>
+<p>₹1000</p>
+<button>Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="images/hoodie.png">
+<h4>Hoodie</h4>
+<p>₹500</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/frok.png">
+<h4>Frock</h4>
+<p>₹2500</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/sahara_suit.png">
+<h4>Sahara Suit</h4>
+<p>₹4000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/Shoes.png">
+<h4>Shoes</h4>
+<p>₹3500</p>
+<button>Add to Cart</button>
+</div>
+<div class="product-card">
+<img src="images/kurti.png">
+<h4>kurti</h4>
+<p>₹2500</p>
+<button>Add to Cart</button>
+</div>
+</div>
+</section>
+
+
+
+<section class="products-section gaming">
+<h1>Games</h1>
+<div class="products">
+<div class="product-card">
+<img src="images/badminton.png" >
+<h4>Badminton</h4>
+<p>₹500</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/cricket.png">
+<h4>Cricket Set</h4>
+<p>₹5000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/basketball.png">
+<h4>Basketball</h4>
+<p>₹3500</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/volleyball.png">
+<h4>volleyball</h4>
+<p>₹3500</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/chess.png">
+<h4>Chess</h4>
+<p>₹400</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/hockey.png">
+<h4>Hockey</h4>
+<p>₹1000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/carrom.png">
+<h4>Carrom Board</h4>
+<p>₹4000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/golf.png">
+<h4>Golf</h4>
+<p>₹1000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/tennis.png">
+<h4>Tennis Equipment</h4>
+<p>₹10000</p>
+<button>Add to Cart</button>
+</div>
+</div>
+</section>
+
+
+
+<section class="products-section toys">
+<h1>Toys</h1>
+<div class="products">
+<div class="product-card">
+<img src="images/kitchen.png">
+<h4>Kitchen Set</h4>
+<p>₹5000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/doctor.png">
+<h4>Doctor Set</h4>
+<p>₹300</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/baby_doll.png">
+<h4>Baby Doll</h4>
+<p>₹3000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/train.png">
+<h4>Toy Train</h4>
+<p>₹3000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/truck.png">
+<h4>Toy Truck</h4>
+<p>₹3000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/educational_laptop.png">
+<h4>Funverse-Educational-Laptop</h4>
+<p>₹5000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/cycle.png">
+<h4>Cycle</h4>
+<p>₹10000</p>
+<button>Add to Cart</button>
+</div>
+
+
+<div class="product-card">
+<img src="images/cube.png">
+<h4>Rubik Cube</h4>
+<p>₹10000</p>
+<button>Add to Cart</button>
+</div>
+
+<div class="product-card">
+<img src="images/teddy.png">
+<h4>Teddy</h4>
+<p>₹2000</p>
+<button>Add to Cart</button>
+</div>
+
+</div>
+
+</section>
+
+
+<script src = "script.js"></script>
+
+</body>
+</html>
